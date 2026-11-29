@@ -1,0 +1,2 @@
+docker build --platform linux/amd64 -t web-server .
+docker run --platform linux/amd64 --rm -d --name dod-fall26-web-server web-server
