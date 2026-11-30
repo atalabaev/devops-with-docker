@@ -1,0 +1,1 @@
+docker run --rm -d --platform linux/amd64 --name dwd-1-09-logs -v "$(pwd)/service.log:/usr/src/app/text.log" devopsdockeruh/simple-web-service
