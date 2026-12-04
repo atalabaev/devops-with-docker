@@ -9,8 +9,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 WORKDIR /app
 COPY 1_12/package.json 1_12/package-lock.json ./
 RUN npm ci && npm install -g serve@14.2.4
-COPY 1_12/public ./public
-COPY 1_12/src ./src
+COPY 1_12 .
 ENV REACT_APP_BACKEND_URL=http://localhost:8080
 RUN npm run build
 EXPOSE 5001
