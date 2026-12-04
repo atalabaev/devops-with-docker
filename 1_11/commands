@@ -1,0 +1,2 @@
+docker build -t dwd-spring .
+docker run --rm -d -p 18080:8080 dwd-spring

@@ -1,0 +1,4 @@
+docker build -t dwd-frontend -f Dockerfile.frontend ..
+docker build -t dwd-backend -f Dockerfile.backend ..
+docker run --rm -d -p 5001:5001 dwd-frontend
+docker run --rm -d -p 8080:8080 dwd-backend

@@ -1,0 +1,2 @@
+docker build -t dwd-frontend-basic .
+docker run --rm -d -p 5001:5001 dwd-frontend-basic

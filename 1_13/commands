@@ -1,0 +1,2 @@
+docker build -t dwd-backend-basic .
+docker run --rm -d -p 8080:8080 dwd-backend-basic

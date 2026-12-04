@@ -1,1 +1,7 @@
-# use here COPY 1_13 .
+FROM golang:1.16-alpine
+WORKDIR /app
+COPY 1_13 .
+RUN CGO_ENABLED=0 go test ./... && CGO_ENABLED=0 go build -o server .
+ENV REQUEST_ORIGIN=http://localhost:5001
+EXPOSE 8080
+CMD ["./server"]
